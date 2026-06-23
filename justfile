@@ -386,7 +386,7 @@ default: all
 
 # Environment variables
 export PROJECT_DIR := justfile_directory()
-export PD2_PROJECT_PATH := '__PD2_PROJECT_PATH__'
+export PD2_PROJECT_PATH := '/Users/densuke/Documents/projects/pd2'
 # uv のキャッシュは制作ディレクトリごとに持たず、グローバル ~/.cache/pd2/uv-cache に集約する(#67)。
 # 旧定義 justfile_directory() + ".uv-cache" は「<制作ディレクトリ>.uv-cache」という日付名の
 # 兄弟ディレクトリを量産していた(#62 で指摘の「日づけ.uv-cache」)。既存のそれらは削除してよい

@@ -1,0 +1,74 @@
+{
+  "self_intro": {
+    "file": "bgm/news-op.mp3",
+    "volume": -20,
+    "fade_in": 0,
+    "fade_out": 0,
+    "loop_fade_duration": 500,
+    "intro_volume_up_duration": 3000,
+    "outro_volume_up_duration": 0
+  },
+  "topics": {
+    "file": "bgm/news-op.mp3",
+    "volume": -20,
+    "fade_in": 0,
+    "fade_out": 2000,
+    "loop_fade_duration": 500,
+    "intro_volume_up_duration": 0,
+    "outro_volume_up_duration": 0
+  },
+  "main1": {
+    "file": "bgm/Morning Latin Bossa #1.mp3",
+    "volume": -20,
+    "fade_in": 2000,
+    "fade_out": 2000,
+    "loop_fade_duration": 500,
+    "intro_volume_up_duration": 0,
+    "outro_volume_up_duration": 0
+  },
+  "main2": {
+    "file": "bgm/Morning Latin Bossa #1.mp3",
+    "volume": -20,
+    "fade_in": 2000,
+    "fade_out": 2000,
+    "loop_fade_duration": 500,
+    "intro_volume_up_duration": 0,
+    "outro_volume_up_duration": 0
+  },
+  "main3": {
+    "file": "bgm/Morning Latin Bossa #1.mp3",
+    "volume": -20,
+    "fade_in": 2000,
+    "fade_out": 2000,
+    "loop_fade_duration": 500,
+    "intro_volume_up_duration": 0,
+    "outro_volume_up_duration": 0
+  },
+  "main4": {
+    "file": "bgm/Morning Latin Bossa #5.mp3",
+    "volume": -20,
+    "fade_in": 2000,
+    "fade_out": 2000,
+    "loop_fade_duration": 500,
+    "intro_volume_up_duration": 0,
+    "outro_volume_up_duration": 0
+  },
+  "main5": {
+    "file": "bgm/Morning Latin Bossa #5.mp3",
+    "volume": -20,
+    "fade_in": 2000,
+    "fade_out": 2000,
+    "loop_fade_duration": 500,
+    "intro_volume_up_duration": 0,
+    "outro_volume_up_duration": 0
+  },
+  "ending": {
+    "file": "bgm/Beautiful Wonderful You - Jason Fabus.mp3",
+    "volume": -15,
+    "fade_in": 1000,
+    "fade_out": 2000,
+    "loop_fade_duration": 500,
+    "intro_volume_up_duration": 0,
+    "outro_volume_up_duration": 8000
+  }
+}

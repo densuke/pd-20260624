@@ -1,0 +1,79 @@
+{
+  "_pd2_version": 1,
+  "_speaker_name": "たくみ",
+  "_speaker_id": 1213011776,
+  "_engine_url": "http://localhost:10101",
+  "_engine_name": "aivisspeech",
+  "_original_text": "2本目は、",
+  "_processed_text": "2本目は、",
+  "_adjustment_profile": "intro",
+  "accent_phrases": [
+    {
+      "moras": [
+        {
+          "text": "ニ",
+          "consonant": "n",
+          "consonant_length": 0.0,
+          "vowel": "i",
+          "vowel_length": 0.0,
+          "pitch": 0.0
+        },
+        {
+          "text": "ホ",
+          "consonant": "h",
+          "consonant_length": 0.0,
+          "vowel": "o",
+          "vowel_length": 0.0,
+          "pitch": 0.0
+        },
+        {
+          "text": "ン",
+          "consonant": null,
+          "consonant_length": null,
+          "vowel": "N",
+          "vowel_length": 0.0,
+          "pitch": 0.0
+        },
+        {
+          "text": "メ",
+          "consonant": "m",
+          "consonant_length": 0.0,
+          "vowel": "e",
+          "vowel_length": 0.0,
+          "pitch": 0.0
+        },
+        {
+          "text": "ワ",
+          "consonant": "w",
+          "consonant_length": 0.0,
+          "vowel": "a",
+          "vowel_length": 0.0,
+          "pitch": 0.0
+        },
+        {
+          "text": ",",
+          "consonant": null,
+          "consonant_length": null,
+          "vowel": "pau",
+          "vowel_length": 0.0,
+          "pitch": 0.0
+        }
+      ],
+      "accent": 5,
+      "pause_mora": null,
+      "is_interrogative": false
+    }
+  ],
+  "speedScale": 0.99,
+  "intonationScale": 1.03,
+  "tempoDynamicsScale": 1.02,
+  "pitchScale": 0.0,
+  "volumeScale": 1.0,
+  "prePhonemeLength": 0.1,
+  "postPhonemeLength": 0.1,
+  "pauseLength": null,
+  "pauseLengthScale": 1.04,
+  "outputSamplingRate": 44100,
+  "outputStereo": false,
+  "kana": "2本目は、"
+}

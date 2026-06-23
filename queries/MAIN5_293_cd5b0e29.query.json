@@ -1,0 +1,585 @@
+{
+  "_pd2_version": 1,
+  "_speaker_name": "中の人",
+  "_speaker_id": 3,
+  "_engine_url": "http://localhost:50021",
+  "_engine_name": "voicevox",
+  "_original_text": "います。C++26は2026年3月のロンドン・クロイドン会議で正式に完成しました。",
+  "_processed_text": "います。シープラスプラス・にじゅうろくは2026年3月のロンドン・クロイドン会議で正式に完成しました。",
+  "_adjustment_profile": "default",
+  "accent_phrases": [
+    {
+      "moras": [
+        {
+          "text": "イ",
+          "consonant": null,
+          "consonant_length": null,
+          "vowel": "i",
+          "vowel_length": 0.08618233352899551,
+          "pitch": 5.633403301239014
+        },
+        {
+          "text": "マ",
+          "consonant": "m",
+          "consonant_length": 0.06372692435979843,
+          "vowel": "a",
+          "vowel_length": 0.12030110508203506,
+          "pitch": 5.770811557769775
+        },
+        {
+          "text": "ス",
+          "consonant": "s",
+          "consonant_length": 0.0695190578699112,
+          "vowel": "U",
+          "vowel_length": 0.0813598483800888,
+          "pitch": 0.0
+        }
+      ],
+      "accent": 2,
+      "pause_mora": {
+        "text": "、",
+        "consonant": null,
+        "consonant_length": null,
+        "vowel": "pau",
+        "vowel_length": 0.30826497077941895,
+        "pitch": 0.0
+      },
+      "is_interrogative": false
+    },
+    {
+      "moras": [
+        {
+          "text": "シ",
+          "consonant": "sh",
+          "consonant_length": 0.13283301889896393,
+          "vowel": "i",
+          "vowel_length": 0.09189211577177048,
+          "pitch": 6.060664653778076
+        },
+        {
+          "text": "イ",
+          "consonant": null,
+          "consonant_length": null,
+          "vowel": "i",
+          "vowel_length": 0.10682158917188644,
+          "pitch": 6.160332202911377
+        },
+        {
+          "text": "プ",
+          "consonant": "p",
+          "consonant_length": 0.07398032397031784,
+          "vowel": "u",
+          "vowel_length": 0.05847812443971634,
+          "pitch": 6.036007881164551
+        },
+        {
+          "text": "ラ",
+          "consonant": "r",
+          "consonant_length": 0.036817800253629684,
+          "vowel": "a",
+          "vowel_length": 0.09915110468864441,
+          "pitch": 5.8958420753479
+        },
+        {
+          "text": "ス",
+          "consonant": "s",
+          "consonant_length": 0.06289598345756531,
+          "vowel": "u",
+          "vowel_length": 0.06865314394235611,
+          "pitch": 5.670343399047852
+        },
+        {
+          "text": "プ",
+          "consonant": "p",
+          "consonant_length": 0.0760728195309639,
+          "vowel": "u",
+          "vowel_length": 0.060642220079898834,
+          "pitch": 5.818253040313721
+        },
+        {
+          "text": "ラ",
+          "consonant": "r",
+          "consonant_length": 0.03423481807112694,
+          "vowel": "a",
+          "vowel_length": 0.10078681260347366,
+          "pitch": 5.92277717590332
+        },
+        {
+          "text": "ス",
+          "consonant": "s",
+          "consonant_length": 0.07009898126125336,
+          "vowel": "u",
+          "vowel_length": 0.06117847561836243,
+          "pitch": 5.9067463874816895
+        },
+        {
+          "text": "ニ",
+          "consonant": "n",
+          "consonant_length": 0.059661172330379486,
+          "vowel": "i",
+          "vowel_length": 0.09323440492153168,
+          "pitch": 5.6605939865112305
+        }
+      ],
+      "accent": 1,
+      "pause_mora": null,
+      "is_interrogative": false
+    },
+    {
+      "moras": [
+        {
+          "text": "ジュ",
+          "consonant": "j",
+          "consonant_length": 0.09597313404083252,
+          "vowel": "u",
+          "vowel_length": 0.08309011161327362,
+          "pitch": 5.5545783042907715
+        },
+        {
+          "text": "ウ",
+          "consonant": null,
+          "consonant_length": null,
+          "vowel": "u",
+          "vowel_length": 0.07760588079690933,
+          "pitch": 5.970695495605469
+        },
+        {
+          "text": "ロ",
+          "consonant": "r",
+          "consonant_length": 0.040594328194856644,
+          "vowel": "o",
+          "vowel_length": 0.10508215427398682,
+          "pitch": 6.0867228507995605
+        },
+        {
+          "text": "ク",
+          "consonant": "k",
+          "consonant_length": 0.07469846308231354,
+          "vowel": "u",
+          "vowel_length": 0.057963475584983826,
+          "pitch": 5.874746799468994
+        },
+        {
+          "text": "ワ",
+          "consonant": "w",
+          "consonant_length": 0.0572410449385643,
+          "vowel": "a",
+          "vowel_length": 0.08657455444335938,
+          "pitch": 5.626007556915283
+        }
+      ],
+      "accent": 2,
+      "pause_mora": null,
+      "is_interrogative": false
+    },
+    {
+      "moras": [
+        {
+          "text": "ニ",
+          "consonant": "n",
+          "consonant_length": 0.06004346162080765,
+          "vowel": "i",
+          "vowel_length": 0.0839473083615303,
+          "pitch": 5.393606662750244
+        },
+        {
+          "text": "セ",
+          "consonant": "s",
+          "consonant_length": 0.0839875191450119,
+          "vowel": "e",
+          "vowel_length": 0.12922464311122894,
+          "pitch": 5.999067783355713
+        },
+        {
+          "text": "ン",
+          "consonant": null,
+          "consonant_length": null,
+          "vowel": "N",
+          "vowel_length": 0.062231339514255524,
+          "pitch": 6.046252727508545
+        }
+      ],
+      "accent": 2,
+      "pause_mora": null,
+      "is_interrogative": false
+    },
+    {
+      "moras": [
+        {
+          "text": "ニ",
+          "consonant": "n",
+          "consonant_length": 0.032046373933553696,
+          "vowel": "i",
+          "vowel_length": 0.08995004743337631,
+          "pitch": 6.019865989685059
+        },
+        {
+          "text": "ジュ",
+          "consonant": "j",
+          "consonant_length": 0.09768211841583252,
+          "vowel": "u",
+          "vowel_length": 0.08365404605865479,
+          "pitch": 6.13555908203125
+        },
+        {
+          "text": "ウ",
+          "consonant": null,
+          "consonant_length": null,
+          "vowel": "u",
+          "vowel_length": 0.07781252264976501,
+          "pitch": 6.001279354095459
+        }
+      ],
+      "accent": 1,
+      "pause_mora": null,
+      "is_interrogative": false
+    },
+    {
+      "moras": [
+        {
+          "text": "ロ",
+          "consonant": "r",
+          "consonant_length": 0.03861391171813011,
+          "vowel": "o",
+          "vowel_length": 0.1000930443406105,
+          "pitch": 5.736538887023926
+        },
+        {
+          "text": "ク",
+          "consonant": "k",
+          "consonant_length": 0.06753912568092346,
+          "vowel": "u",
+          "vowel_length": 0.060510292649269104,
+          "pitch": 5.966996192932129
+        },
+        {
+          "text": "ネ",
+          "consonant": "n",
+          "consonant_length": 0.05916620045900345,
+          "vowel": "e",
+          "vowel_length": 0.12293177098035812,
+          "pitch": 6.015782356262207
+        },
+        {
+          "text": "ン",
+          "consonant": null,
+          "consonant_length": null,
+          "vowel": "N",
+          "vowel_length": 0.07277646660804749,
+          "pitch": 5.858862400054932
+        }
+      ],
+      "accent": 2,
+      "pause_mora": null,
+      "is_interrogative": false
+    },
+    {
+      "moras": [
+        {
+          "text": "サ",
+          "consonant": "s",
+          "consonant_length": 0.07146970927715302,
+          "vowel": "a",
+          "vowel_length": 0.12915170192718506,
+          "pitch": 6.06141996383667
+        },
+        {
+          "text": "ン",
+          "consonant": null,
+          "consonant_length": null,
+          "vowel": "N",
+          "vowel_length": 0.0629841685295105,
+          "pitch": 6.106346607208252
+        },
+        {
+          "text": "ガ",
+          "consonant": "g",
+          "consonant_length": 0.03364795818924904,
+          "vowel": "a",
+          "vowel_length": 0.10429923981428146,
+          "pitch": 6.005534648895264
+        },
+        {
+          "text": "ツ",
+          "consonant": "ts",
+          "consonant_length": 0.07567950338125229,
+          "vowel": "u",
+          "vowel_length": 0.05014253035187721,
+          "pitch": 5.757688045501709
+        },
+        {
+          "text": "ノ",
+          "consonant": "n",
+          "consonant_length": 0.05076821893453598,
+          "vowel": "o",
+          "vowel_length": 0.09605894982814789,
+          "pitch": 5.587658882141113
+        }
+      ],
+      "accent": 1,
+      "pause_mora": null,
+      "is_interrogative": false
+    },
+    {
+      "moras": [
+        {
+          "text": "ロ",
+          "consonant": "r",
+          "consonant_length": 0.04893118888139725,
+          "vowel": "o",
+          "vowel_length": 0.12973064184188843,
+          "pitch": 5.779911994934082
+        },
+        {
+          "text": "ン",
+          "consonant": null,
+          "consonant_length": null,
+          "vowel": "N",
+          "vowel_length": 0.0835757926106453,
+          "pitch": 6.074154853820801
+        },
+        {
+          "text": "ド",
+          "consonant": "d",
+          "consonant_length": 0.04805869236588478,
+          "vowel": "o",
+          "vowel_length": 0.11277637630701065,
+          "pitch": 5.959323406219482
+        },
+        {
+          "text": "ン",
+          "consonant": null,
+          "consonant_length": null,
+          "vowel": "N",
+          "vowel_length": 0.10298945754766464,
+          "pitch": 5.696338176727295
+        }
+      ],
+      "accent": 1,
+      "pause_mora": {
+        "text": "、",
+        "consonant": null,
+        "consonant_length": null,
+        "vowel": "pau",
+        "vowel_length": 0.38427069783210754,
+        "pitch": 0.0
+      },
+      "is_interrogative": false
+    },
+    {
+      "moras": [
+        {
+          "text": "ク",
+          "consonant": "k",
+          "consonant_length": 0.09927944093942642,
+          "vowel": "u",
+          "vowel_length": 0.061418429017066956,
+          "pitch": 5.517309188842773
+        },
+        {
+          "text": "ロ",
+          "consonant": "r",
+          "consonant_length": 0.04313207045197487,
+          "vowel": "o",
+          "vowel_length": 0.12123925238847733,
+          "pitch": 5.787139892578125
+        },
+        {
+          "text": "イ",
+          "consonant": null,
+          "consonant_length": null,
+          "vowel": "i",
+          "vowel_length": 0.07192837446928024,
+          "pitch": 6.014004707336426
+        },
+        {
+          "text": "ド",
+          "consonant": "d",
+          "consonant_length": 0.057739920914173126,
+          "vowel": "o",
+          "vowel_length": 0.12564030289649963,
+          "pitch": 6.1086106300354
+        },
+        {
+          "text": "ン",
+          "consonant": null,
+          "consonant_length": null,
+          "vowel": "N",
+          "vowel_length": 0.08944098651409149,
+          "pitch": 6.122481346130371
+        },
+        {
+          "text": "カ",
+          "consonant": "k",
+          "consonant_length": 0.06114257872104645,
+          "vowel": "a",
+          "vowel_length": 0.11475105583667755,
+          "pitch": 6.198389530181885
+        },
+        {
+          "text": "イ",
+          "consonant": null,
+          "consonant_length": null,
+          "vowel": "i",
+          "vowel_length": 0.07112030684947968,
+          "pitch": 6.184973239898682
+        },
+        {
+          "text": "ギ",
+          "consonant": "g",
+          "consonant_length": 0.06505895406007767,
+          "vowel": "i",
+          "vowel_length": 0.06498587131500244,
+          "pitch": 6.096955299377441
+        },
+        {
+          "text": "デ",
+          "consonant": "d",
+          "consonant_length": 0.05287459120154381,
+          "vowel": "e",
+          "vowel_length": 0.08983850479125977,
+          "pitch": 5.784841537475586
+        }
+      ],
+      "accent": 6,
+      "pause_mora": null,
+      "is_interrogative": false
+    },
+    {
+      "moras": [
+        {
+          "text": "セ",
+          "consonant": "s",
+          "consonant_length": 0.08807974308729172,
+          "vowel": "e",
+          "vowel_length": 0.08424610644578934,
+          "pitch": 5.664828300476074
+        },
+        {
+          "text": "エ",
+          "consonant": null,
+          "consonant_length": null,
+          "vowel": "e",
+          "vowel_length": 0.09170045703649521,
+          "pitch": 5.854496955871582
+        },
+        {
+          "text": "シ",
+          "consonant": "sh",
+          "consonant_length": 0.04202890396118164,
+          "vowel": "I",
+          "vowel_length": 0.06342434883117676,
+          "pitch": 0.0
+        },
+        {
+          "text": "キ",
+          "consonant": "k",
+          "consonant_length": 0.07970108091831207,
+          "vowel": "i",
+          "vowel_length": 0.05698373168706894,
+          "pitch": 5.999267578125
+        },
+        {
+          "text": "ニ",
+          "consonant": "n",
+          "consonant_length": 0.05535975843667984,
+          "vowel": "i",
+          "vowel_length": 0.0915370061993599,
+          "pitch": 5.978356838226318
+        }
+      ],
+      "accent": 5,
+      "pause_mora": null,
+      "is_interrogative": false
+    },
+    {
+      "moras": [
+        {
+          "text": "カ",
+          "consonant": "k",
+          "consonant_length": 0.07390464097261429,
+          "vowel": "a",
+          "vowel_length": 0.13010826706886292,
+          "pitch": 5.920870304107666
+        },
+        {
+          "text": "ン",
+          "consonant": null,
+          "consonant_length": null,
+          "vowel": "N",
+          "vowel_length": 0.07443886250257492,
+          "pitch": 5.967590808868408
+        },
+        {
+          "text": "セ",
+          "consonant": "s",
+          "consonant_length": 0.07437693327665329,
+          "vowel": "e",
+          "vowel_length": 0.0807218849658966,
+          "pitch": 6.077887535095215
+        },
+        {
+          "text": "エ",
+          "consonant": null,
+          "consonant_length": null,
+          "vowel": "e",
+          "vowel_length": 0.08368515968322754,
+          "pitch": 6.104068279266357
+        }
+      ],
+      "accent": 4,
+      "pause_mora": null,
+      "is_interrogative": false
+    },
+    {
+      "moras": [
+        {
+          "text": "シ",
+          "consonant": "sh",
+          "consonant_length": 0.05839076638221741,
+          "vowel": "i",
+          "vowel_length": 0.06732404232025146,
+          "pitch": 6.131473541259766
+        },
+        {
+          "text": "マ",
+          "consonant": "m",
+          "consonant_length": 0.05797697603702545,
+          "vowel": "a",
+          "vowel_length": 0.09471456706523895,
+          "pitch": 6.162559986114502
+        },
+        {
+          "text": "シ",
+          "consonant": "sh",
+          "consonant_length": 0.029563581570982933,
+          "vowel": "I",
+          "vowel_length": 0.06060812622308731,
+          "pitch": 0.0
+        },
+        {
+          "text": "タ",
+          "consonant": "t",
+          "consonant_length": 0.06008806824684143,
+          "vowel": "a",
+          "vowel_length": 0.18884360790252686,
+          "pitch": 6.013315200805664
+        }
+      ],
+      "accent": 2,
+      "pause_mora": null,
+      "is_interrogative": false
+    }
+  ],
+  "speedScale": 1.15,
+  "pitchScale": 0.0,
+  "intonationScale": 1.0,
+  "volumeScale": 1.0,
+  "prePhonemeLength": 0.1,
+  "postPhonemeLength": 0.1,
+  "pauseLength": null,
+  "pauseLengthScale": 1.0,
+  "outputSamplingRate": 24000,
+  "outputStereo": false,
+  "kana": "イマ'_ス、シ'イプラスプラスニ/ジュウ'ロクワ/ニセ'ン/ニ'ジュウ/ロク'ネン/サ'ンガツノ/ロ'ンドン、クロイドンカ'イギデ/セエ_シキニ'/カンセエ'/シマ'_シタ"
+}

@@ -23,7 +23,7 @@ from pathlib import Path
 
 # pd2 本体の絶対パス。--init 時に template_installer がプレースホルダを実パスへ置換する
 # (Windows の場合はバックスラッシュを / へ正規化済み)。
-PD2 = Path("__PD2_PROJECT_PATH__")
+PD2 = Path("/Users/densuke/Documents/projects/pd2")
 # このエピソードのプロジェクト dir(snakemake の作業 dir = Snakefile の所在)。
 PROJECT = Path(workflow.basedir).resolve()
 

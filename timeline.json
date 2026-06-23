@@ -1,0 +1,264 @@
+{
+  "resolution": [
+    1920,
+    1080
+  ],
+  "framerate": 30,
+  "encoding": {
+    "codec": "h264",
+    "quality": 0.5
+  },
+  "background_video": "/Users/densuke/.config/pd2/base-assets/ball_bokeh_02_slyblue.mp4",
+  "audio": "/Users/densuke/Documents/pd/2026/06/24/trend.wav",
+  "subtitles": null,
+  "sections": [
+    {
+      "name": "intro",
+      "image": null,
+      "video": "/Users/densuke/Documents/pd/2026/06/24/op.mp4",
+      "start_time": 0.0,
+      "duration": 16.657007,
+      "transition_in": null,
+      "transition_out": null
+    },
+    {
+      "name": "self_intro",
+      "image": "/Users/densuke/.config/pd2/base-assets/title-base-rainyseason-walking.png",
+      "video": null,
+      "start_time": 16.657007,
+      "duration": 75.769891,
+      "transition_in": {
+        "type": "fade",
+        "duration": 1.0
+      },
+      "transition_out": null,
+      "ken_burns": {
+        "enabled": true,
+        "zoom_max": 1.08,
+        "direction": "in"
+      }
+    },
+    {
+      "name": "self_intro#1",
+      "image": "/Users/densuke/Documents/pd/2026/06/24/assets/topics.png",
+      "video": null,
+      "start_time": 92.426898,
+      "duration": 62.346102,
+      "transition_in": {
+        "type": "fade",
+        "duration": 1.0
+      },
+      "transition_out": {
+        "type": "fade",
+        "duration": 1.0
+      },
+      "ken_burns": {
+        "enabled": true,
+        "zoom_max": 1.08,
+        "direction": "in"
+      }
+    },
+    {
+      "name": "main1",
+      "image": "/Users/densuke/Documents/pd/2026/06/24/assets/1-1.png",
+      "video": null,
+      "start_time": 154.773,
+      "duration": 181.090702,
+      "transition_in": {
+        "type": "fade",
+        "duration": 1.0
+      },
+      "transition_out": null,
+      "ken_burns": {
+        "enabled": true,
+        "zoom_max": 1.08,
+        "direction": "in"
+      }
+    },
+    {
+      "name": "main1#1",
+      "image": "/Users/densuke/Documents/pd/2026/06/24/assets/1-2.png",
+      "video": null,
+      "start_time": 335.863702,
+      "duration": 149.806069,
+      "transition_in": {
+        "type": "fade",
+        "duration": 1.0
+      },
+      "transition_out": {
+        "type": "fade",
+        "duration": 1.0
+      },
+      "ken_burns": {
+        "enabled": true,
+        "zoom_max": 1.08,
+        "direction": "in"
+      }
+    },
+    {
+      "name": "main2",
+      "image": "/Users/densuke/Documents/pd/2026/06/24/assets/2-1.png",
+      "video": null,
+      "start_time": 485.669771,
+      "duration": 146.696504,
+      "transition_in": {
+        "type": "fade",
+        "duration": 1.0
+      },
+      "transition_out": null,
+      "ken_burns": {
+        "enabled": true,
+        "zoom_max": 1.08,
+        "direction": "in"
+      }
+    },
+    {
+      "name": "main2#1",
+      "image": "/Users/densuke/Documents/pd/2026/06/24/assets/2-2.png",
+      "video": null,
+      "start_time": 632.366275,
+      "duration": 142.01935,
+      "transition_in": {
+        "type": "fade",
+        "duration": 1.0
+      },
+      "transition_out": {
+        "type": "fade",
+        "duration": 1.0
+      },
+      "ken_burns": {
+        "enabled": true,
+        "zoom_max": 1.08,
+        "direction": "in"
+      }
+    },
+    {
+      "name": "main3",
+      "image": "/Users/densuke/Documents/pd/2026/06/24/assets/3-1.png",
+      "video": null,
+      "start_time": 774.385625,
+      "duration": 129.549231,
+      "transition_in": {
+        "type": "fade",
+        "duration": 1.0
+      },
+      "transition_out": null,
+      "ken_burns": {
+        "enabled": true,
+        "zoom_max": 1.08,
+        "direction": "in"
+      }
+    },
+    {
+      "name": "main3#1",
+      "image": "/Users/densuke/Documents/pd/2026/06/24/assets/3-2.png",
+      "video": null,
+      "start_time": 903.934856,
+      "duration": 147.611081,
+      "transition_in": {
+        "type": "fade",
+        "duration": 1.0
+      },
+      "transition_out": {
+        "type": "fade",
+        "duration": 1.0
+      },
+      "ken_burns": {
+        "enabled": true,
+        "zoom_max": 1.08,
+        "direction": "in"
+      }
+    },
+    {
+      "name": "main4",
+      "image": "/Users/densuke/Documents/pd/2026/06/24/assets/4-1.png",
+      "video": null,
+      "start_time": 1051.545937,
+      "duration": 111.002714,
+      "transition_in": {
+        "type": "fade",
+        "duration": 1.0
+      },
+      "transition_out": null,
+      "ken_burns": {
+        "enabled": true,
+        "zoom_max": 1.08,
+        "direction": "in"
+      }
+    },
+    {
+      "name": "main4#1",
+      "image": "/Users/densuke/Documents/pd/2026/06/24/assets/4-2.png",
+      "video": null,
+      "start_time": 1162.548651,
+      "duration": 179.23314,
+      "transition_in": {
+        "type": "fade",
+        "duration": 1.0
+      },
+      "transition_out": {
+        "type": "fade",
+        "duration": 1.0
+      },
+      "ken_burns": {
+        "enabled": true,
+        "zoom_max": 1.08,
+        "direction": "in"
+      }
+    },
+    {
+      "name": "main5",
+      "image": "/Users/densuke/Documents/pd/2026/06/24/assets/5-1.png",
+      "video": null,
+      "start_time": 1341.781792,
+      "duration": 128.063762,
+      "transition_in": {
+        "type": "fade",
+        "duration": 1.0
+      },
+      "transition_out": null,
+      "ken_burns": {
+        "enabled": true,
+        "zoom_max": 1.08,
+        "direction": "in"
+      }
+    },
+    {
+      "name": "main5#1",
+      "image": "/Users/densuke/Documents/pd/2026/06/24/assets/5-2.png",
+      "video": null,
+      "start_time": 1469.845553,
+      "duration": 255.273238,
+      "transition_in": {
+        "type": "fade",
+        "duration": 1.0
+      },
+      "transition_out": {
+        "type": "fade",
+        "duration": 1.0
+      },
+      "ken_burns": {
+        "enabled": true,
+        "zoom_max": 1.08,
+        "direction": "in"
+      }
+    },
+    {
+      "name": "ending",
+      "image": "/Users/densuke/.config/pd2/base-assets/title-base-rainyseason-walking.png",
+      "video": null,
+      "start_time": 1725.118792,
+      "duration": 123.684687,
+      "transition_in": {
+        "type": "fade",
+        "duration": 1.0
+      },
+      "transition_out": null,
+      "ken_burns": {
+        "enabled": true,
+        "zoom_max": 1.08,
+        "direction": "in"
+      }
+    }
+  ]
+}

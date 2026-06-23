@@ -1,0 +1,156 @@
+{
+  "_pd2_version": 1,
+  "_speaker_name": "中の人",
+  "_speaker_id": 3,
+  "_engine_url": "http://localhost:50021",
+  "_engine_name": "voicevox",
+  "_original_text": "似た名前ですが別物です。",
+  "_processed_text": "似た名前ですが別物です。",
+  "_adjustment_profile": "default",
+  "accent_phrases": [
+    {
+      "moras": [
+        {
+          "text": "ニ",
+          "consonant": "n",
+          "consonant_length": 0.06350322812795639,
+          "vowel": "i",
+          "vowel_length": 0.08227503299713135,
+          "pitch": 5.571940898895264
+        },
+        {
+          "text": "タ",
+          "consonant": "t",
+          "consonant_length": 0.06518000364303589,
+          "vowel": "a",
+          "vowel_length": 0.09101053327322006,
+          "pitch": 5.896565914154053
+        }
+      ],
+      "accent": 2,
+      "pause_mora": null,
+      "is_interrogative": false
+    },
+    {
+      "moras": [
+        {
+          "text": "ナ",
+          "consonant": "n",
+          "consonant_length": 0.055523794144392014,
+          "vowel": "a",
+          "vowel_length": 0.08494852483272552,
+          "pitch": 5.777458667755127
+        },
+        {
+          "text": "マ",
+          "consonant": "m",
+          "consonant_length": 0.0683613196015358,
+          "vowel": "a",
+          "vowel_length": 0.097324900329113,
+          "pitch": 5.878592491149902
+        },
+        {
+          "text": "エ",
+          "consonant": null,
+          "consonant_length": null,
+          "vowel": "e",
+          "vowel_length": 0.08304181694984436,
+          "pitch": 6.029513835906982
+        },
+        {
+          "text": "デ",
+          "consonant": "d",
+          "consonant_length": 0.05367690697312355,
+          "vowel": "e",
+          "vowel_length": 0.09490448981523514,
+          "pitch": 6.087414264678955
+        },
+        {
+          "text": "ス",
+          "consonant": "s",
+          "consonant_length": 0.044669412076473236,
+          "vowel": "U",
+          "vowel_length": 0.05865500867366791,
+          "pitch": 0.0
+        },
+        {
+          "text": "ガ",
+          "consonant": "g",
+          "consonant_length": 0.06928170472383499,
+          "vowel": "a",
+          "vowel_length": 0.08758178353309631,
+          "pitch": 5.692989826202393
+        }
+      ],
+      "accent": 4,
+      "pause_mora": null,
+      "is_interrogative": false
+    },
+    {
+      "moras": [
+        {
+          "text": "ベ",
+          "consonant": "b",
+          "consonant_length": 0.05709463357925415,
+          "vowel": "e",
+          "vowel_length": 0.0927383229136467,
+          "pitch": 5.359193801879883
+        },
+        {
+          "text": "ツ",
+          "consonant": "ts",
+          "consonant_length": 0.07560250908136368,
+          "vowel": "u",
+          "vowel_length": 0.054702263325452805,
+          "pitch": 5.649592399597168
+        },
+        {
+          "text": "モ",
+          "consonant": "m",
+          "consonant_length": 0.05416901409626007,
+          "vowel": "o",
+          "vowel_length": 0.08374101668596268,
+          "pitch": 5.829437732696533
+        },
+        {
+          "text": "ノ",
+          "consonant": "n",
+          "consonant_length": 0.055997710675001144,
+          "vowel": "o",
+          "vowel_length": 0.07562335580587387,
+          "pitch": 5.944677352905273
+        },
+        {
+          "text": "デ",
+          "consonant": "d",
+          "consonant_length": 0.05799967050552368,
+          "vowel": "e",
+          "vowel_length": 0.11507820338010788,
+          "pitch": 5.997705936431885
+        },
+        {
+          "text": "ス",
+          "consonant": "s",
+          "consonant_length": 0.07597921043634415,
+          "vowel": "U",
+          "vowel_length": 0.10456141829490662,
+          "pitch": 0.0
+        }
+      ],
+      "accent": 5,
+      "pause_mora": null,
+      "is_interrogative": false
+    }
+  ],
+  "speedScale": 1.15,
+  "pitchScale": 0.0,
+  "intonationScale": 1.0,
+  "volumeScale": 1.0,
+  "prePhonemeLength": 0.1,
+  "postPhonemeLength": 0.1,
+  "pauseLength": null,
+  "pauseLengthScale": 1.0,
+  "outputSamplingRate": 24000,
+  "outputStereo": false,
+  "kana": "ニタ'/ナマエデ'_スガ/ベツモノデ'_ス"
+}

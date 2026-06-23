@@ -1,0 +1,33 @@
+{
+  "_comment": "演出マーカー(performance_markers.json)→AudioQueryスケールの再適用台帳。`podcast_tool --apply-tuning`(just apply-tuning)で queries/*.query.json へ決定的に適用される。prepare-queries 再生成で手動調整が消えた後の復元に使う。各 rule は marker(演出ラベル)と params(speedScale/intonationScale/tempoDynamicsScale/volumeScale/pauseLengthScale/pitchScale)を持つ。speedScale<1.0=ゆっくり、pauseLengthScale>1.0=間を広げる、volume/intonationScale>1.0=強調。正準ラベル(少しゆっくりめに/強調して/慎重に/弱々しく)に加え、実運用で使われる別名(少し強調して/落ち着いて/注意を促して)も定義している。値は控えめに始め、試聴しながら調整すること。",
+  "rules": [
+    {
+      "marker": "少しゆっくりめに",
+      "params": {"speedScale": 0.90, "intonationScale": 0.98, "tempoDynamicsScale": 0.96, "volumeScale": 1.0, "pauseLengthScale": 1.12}
+    },
+    {
+      "marker": "強調して",
+      "params": {"speedScale": 0.99, "intonationScale": 1.04, "tempoDynamicsScale": 1.04, "volumeScale": 1.06, "pauseLengthScale": 1.03}
+    },
+    {
+      "marker": "少し強調して",
+      "params": {"speedScale": 0.99, "intonationScale": 1.04, "tempoDynamicsScale": 1.04, "volumeScale": 1.06, "pauseLengthScale": 1.03}
+    },
+    {
+      "marker": "慎重に",
+      "params": {"speedScale": 0.94, "intonationScale": 0.96, "tempoDynamicsScale": 0.94, "volumeScale": 0.98, "pauseLengthScale": 1.08}
+    },
+    {
+      "marker": "落ち着いて",
+      "params": {"speedScale": 0.94, "intonationScale": 0.96, "tempoDynamicsScale": 0.94, "volumeScale": 0.98, "pauseLengthScale": 1.08}
+    },
+    {
+      "marker": "注意を促して",
+      "params": {"speedScale": 0.95, "intonationScale": 1.02, "tempoDynamicsScale": 1.03, "volumeScale": 1.05, "pauseLengthScale": 1.08}
+    },
+    {
+      "marker": "弱々しく",
+      "params": {"speedScale": 0.94, "intonationScale": 0.82, "tempoDynamicsScale": 0.90, "volumeScale": 0.85, "pitchScale": -0.03, "pauseLengthScale": 1.08}
+    }
+  ]
+}

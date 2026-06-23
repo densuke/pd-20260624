@@ -16,18 +16,5 @@
     "speed_scale": 1.15,
     "outline_color": "05FF05",
     "color": "FFFFFF"
-  },
-  "ナレーター": {
-    "id": 1017479712,
-    "speed_scale": 1.0,
-    "color": "FF0303",
-    "outline_color": "FFFFFF"
-  },
-  "MC": {
-    "id": 1213011776,
-    "speed_scale": 1.0,
-    "color": "0000FF",
-    "outline_color": "FFFFFF"
   }
-
 }

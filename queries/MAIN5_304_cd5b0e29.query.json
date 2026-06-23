@@ -1,0 +1,227 @@
+{
+  "_pd2_version": 1,
+  "_speaker_name": "中の人",
+  "_speaker_id": 3,
+  "_engine_url": "http://localhost:50021",
+  "_engine_name": "voicevox",
+  "_original_text": "Herb Sutterによるブルノ会議報告では、",
+  "_processed_text": "ハーブサッターによるブルノ会議報告では、",
+  "_adjustment_profile": "default",
+  "accent_phrases": [
+    {
+      "moras": [
+        {
+          "text": "ハ",
+          "consonant": "h",
+          "consonant_length": 0.0876891240477562,
+          "vowel": "a",
+          "vowel_length": 0.1154402643442154,
+          "pitch": 5.907956600189209
+        },
+        {
+          "text": "ア",
+          "consonant": null,
+          "consonant_length": null,
+          "vowel": "a",
+          "vowel_length": 0.11555954813957214,
+          "pitch": 6.080970764160156
+        },
+        {
+          "text": "ブ",
+          "consonant": "b",
+          "consonant_length": 0.0624740868806839,
+          "vowel": "u",
+          "vowel_length": 0.07431725412607193,
+          "pitch": 5.964900970458984
+        },
+        {
+          "text": "サ",
+          "consonant": "s",
+          "consonant_length": 0.08254606276750565,
+          "vowel": "a",
+          "vowel_length": 0.12517830729484558,
+          "pitch": 5.883501052856445
+        },
+        {
+          "text": "ッ",
+          "consonant": null,
+          "consonant_length": null,
+          "vowel": "cl",
+          "vowel_length": 0.06195762753486633,
+          "pitch": 0.0
+        },
+        {
+          "text": "タ",
+          "consonant": "t",
+          "consonant_length": 0.06249276548624039,
+          "vowel": "a",
+          "vowel_length": 0.09594015032052994,
+          "pitch": 5.747835159301758
+        },
+        {
+          "text": "ア",
+          "consonant": null,
+          "consonant_length": null,
+          "vowel": "a",
+          "vowel_length": 0.09911981225013733,
+          "pitch": 5.750903129577637
+        },
+        {
+          "text": "ニ",
+          "consonant": "n",
+          "consonant_length": 0.061673641204833984,
+          "vowel": "i",
+          "vowel_length": 0.08682071417570114,
+          "pitch": 5.686140060424805
+        }
+      ],
+      "accent": 1,
+      "pause_mora": null,
+      "is_interrogative": false
+    },
+    {
+      "moras": [
+        {
+          "text": "ヨ",
+          "consonant": "y",
+          "consonant_length": 0.06356984376907349,
+          "vowel": "o",
+          "vowel_length": 0.08040035516023636,
+          "pitch": 5.657488822937012
+        },
+        {
+          "text": "ル",
+          "consonant": "r",
+          "consonant_length": 0.04194554314017296,
+          "vowel": "u",
+          "vowel_length": 0.07412798702716827,
+          "pitch": 5.648592472076416
+        }
+      ],
+      "accent": 2,
+      "pause_mora": null,
+      "is_interrogative": false
+    },
+    {
+      "moras": [
+        {
+          "text": "ブ",
+          "consonant": "b",
+          "consonant_length": 0.06506837159395218,
+          "vowel": "u",
+          "vowel_length": 0.07790842652320862,
+          "pitch": 5.6967997550964355
+        },
+        {
+          "text": "ル",
+          "consonant": "r",
+          "consonant_length": 0.03160804137587547,
+          "vowel": "u",
+          "vowel_length": 0.07279670238494873,
+          "pitch": 5.961197853088379
+        },
+        {
+          "text": "ノ",
+          "consonant": "n",
+          "consonant_length": 0.05820557475090027,
+          "vowel": "o",
+          "vowel_length": 0.1040961965918541,
+          "pitch": 5.729982852935791
+        }
+      ],
+      "accent": 1,
+      "pause_mora": null,
+      "is_interrogative": false
+    },
+    {
+      "moras": [
+        {
+          "text": "カ",
+          "consonant": "k",
+          "consonant_length": 0.07159829884767532,
+          "vowel": "a",
+          "vowel_length": 0.11644928902387619,
+          "pitch": 5.544323444366455
+        },
+        {
+          "text": "イ",
+          "consonant": null,
+          "consonant_length": null,
+          "vowel": "i",
+          "vowel_length": 0.07601708918809891,
+          "pitch": 5.717578887939453
+        },
+        {
+          "text": "ギ",
+          "consonant": "g",
+          "consonant_length": 0.06499539315700531,
+          "vowel": "i",
+          "vowel_length": 0.08128312230110168,
+          "pitch": 5.868272304534912
+        },
+        {
+          "text": "ホ",
+          "consonant": "h",
+          "consonant_length": 0.08978231251239777,
+          "vowel": "o",
+          "vowel_length": 0.07582485675811768,
+          "pitch": 6.109988212585449
+        },
+        {
+          "text": "オ",
+          "consonant": null,
+          "consonant_length": null,
+          "vowel": "o",
+          "vowel_length": 0.0960819348692894,
+          "pitch": 6.164815902709961
+        },
+        {
+          "text": "コ",
+          "consonant": "k",
+          "consonant_length": 0.05930156260728836,
+          "vowel": "o",
+          "vowel_length": 0.08238931745290756,
+          "pitch": 6.055147171020508
+        },
+        {
+          "text": "ク",
+          "consonant": "k",
+          "consonant_length": 0.05825197696685791,
+          "vowel": "u",
+          "vowel_length": 0.05596128851175308,
+          "pitch": 5.835512161254883
+        },
+        {
+          "text": "デ",
+          "consonant": "d",
+          "consonant_length": 0.049468543380498886,
+          "vowel": "e",
+          "vowel_length": 0.11521381884813309,
+          "pitch": 5.655558109283447
+        },
+        {
+          "text": "ワ",
+          "consonant": "w",
+          "consonant_length": 0.06902652233839035,
+          "vowel": "a",
+          "vowel_length": 0.1658414900302887,
+          "pitch": 5.606086730957031
+        }
+      ],
+      "accent": 4,
+      "pause_mora": null,
+      "is_interrogative": false
+    }
+  ],
+  "speedScale": 1.15,
+  "pitchScale": 0.0,
+  "intonationScale": 1.0,
+  "volumeScale": 1.0,
+  "prePhonemeLength": 0.1,
+  "postPhonemeLength": 0.1,
+  "pauseLength": null,
+  "pauseLengthScale": 1.0,
+  "outputSamplingRate": 24000,
+  "outputStereo": false,
+  "kana": "ハ'アブサッタアニ/ヨル'/ブ'ルノ/カイギホ'オコクデワ"
+}

@@ -88,8 +88,8 @@
     }
   },
   "opening_short": {
-    "top_text": "",
-    "bottom_text": "気になる答えは本編で\n概要欄のリンクから",
+    "top_text": "自分の機械を作る自由",
+    "bottom_text": "自分のPCにSteamOSを入れる方法から\nAIが書いたRustドライバまで5本",
     "bg_color": "#000000",
     "text": {
       "font_name": "Hiragino Maru Gothic Pro",

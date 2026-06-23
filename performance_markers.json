@@ -1,0 +1,294 @@
+{
+  "version": 1,
+  "source": "/Users/densuke/Documents/pd/2026/06/24/script-directed.txt",
+  "clean_script": "/Users/densuke/Documents/pd/2026/06/24/script.txt",
+  "marker_syntax": "【...】, empty 【】 resets to standard delivery",
+  "items": [
+    {
+      "line_number": 85,
+      "dialogue_index": 75,
+      "section": "MAIN1",
+      "speaker": "中の人",
+      "source_text": "【慎重に】ただしこれはValveの自己申告値で、調査時点で独立した第三者ベンチマークは未取得です。【】",
+      "clean_text": "ただしこれはValveの自己申告値で、調査時点で独立した第三者ベンチマークは未取得です。",
+      "markers": [
+        {
+          "label": "慎重に",
+          "type": "instruction",
+          "char_index": 0,
+          "raw": "【慎重に】"
+        },
+        {
+          "label": "",
+          "type": "reset",
+          "char_index": 44,
+          "raw": "【】"
+        }
+      ]
+    },
+    {
+      "line_number": 113,
+      "dialogue_index": 101,
+      "section": "MAIN1",
+      "speaker": "たくみ",
+      "source_text": "これが今回の発表の中で【少しゆっくりめに】最も影響が広い【】かもしれません。",
+      "clean_text": "これが今回の発表の中で最も影響が広いかもしれません。",
+      "markers": [
+        {
+          "label": "少しゆっくりめに",
+          "type": "instruction",
+          "char_index": 11,
+          "raw": "【少しゆっくりめに】"
+        },
+        {
+          "label": "",
+          "type": "reset",
+          "char_index": 18,
+          "raw": "【】"
+        }
+      ]
+    },
+    {
+      "line_number": 124,
+      "dialogue_index": 112,
+      "section": "MAIN1",
+      "speaker": "中の人",
+      "source_text": "【慎重に】この入力遅延の数値は主にハンドヘルドでの計測値で、デスクトップでの効果は未確認です。【】参考値として見てください。",
+      "clean_text": "この入力遅延の数値は主にハンドヘルドでの計測値で、デスクトップでの効果は未確認です。参考値として見てください。",
+      "markers": [
+        {
+          "label": "慎重に",
+          "type": "instruction",
+          "char_index": 0,
+          "raw": "【慎重に】"
+        },
+        {
+          "label": "",
+          "type": "reset",
+          "char_index": 42,
+          "raw": "【】"
+        }
+      ]
+    },
+    {
+      "line_number": 133,
+      "dialogue_index": 121,
+      "section": "MAIN1",
+      "speaker": "たくみ",
+      "source_text": "まさにそこです。土台を自ら組み直して【強調して】「自分の機械」を作る【】、という今日のテーマが最初から全開でしたね。",
+      "clean_text": "まさにそこです。土台を自ら組み直して「自分の機械」を作る、という今日のテーマが最初から全開でしたね。",
+      "markers": [
+        {
+          "label": "強調して",
+          "type": "instruction",
+          "char_index": 18,
+          "raw": "【強調して】"
+        },
+        {
+          "label": "",
+          "type": "reset",
+          "char_index": 28,
+          "raw": "【】"
+        }
+      ]
+    },
+    {
+      "line_number": 175,
+      "dialogue_index": 160,
+      "section": "MAIN2",
+      "speaker": "中の人",
+      "source_text": "【慎重に】ただしこれは旧世代のデータで、現行のESXi 8系や9系の数値は未取得です。【】",
+      "clean_text": "ただしこれは旧世代のデータで、現行のESXi 8系や9系の数値は未取得です。",
+      "markers": [
+        {
+          "label": "慎重に",
+          "type": "instruction",
+          "char_index": 0,
+          "raw": "【慎重に】"
+        },
+        {
+          "label": "",
+          "type": "reset",
+          "char_index": 38,
+          "raw": "【】"
+        }
+      ]
+    },
+    {
+      "line_number": 219,
+      "dialogue_index": 202,
+      "section": "MAIN2",
+      "speaker": "たくみ",
+      "source_text": "まさに【強調して】「コピーをやめる知恵」【】が今日のもう一本の軸です。",
+      "clean_text": "まさに「コピーをやめる知恵」が今日のもう一本の軸です。",
+      "markers": [
+        {
+          "label": "強調して",
+          "type": "instruction",
+          "char_index": 3,
+          "raw": "【強調して】"
+        },
+        {
+          "label": "",
+          "type": "reset",
+          "char_index": 14,
+          "raw": "【】"
+        }
+      ]
+    },
+    {
+      "line_number": 254,
+      "dialogue_index": 234,
+      "section": "MAIN3",
+      "speaker": "たくみ",
+      "source_text": "【強調して】「全書き直し」【】という思い切った対策です。ハーフの修正ではなく、根本から組み直した。",
+      "clean_text": "「全書き直し」という思い切った対策です。ハーフの修正ではなく、根本から組み直した。",
+      "markers": [
+        {
+          "label": "強調して",
+          "type": "instruction",
+          "char_index": 0,
+          "raw": "【強調して】"
+        },
+        {
+          "label": "",
+          "type": "reset",
+          "char_index": 7,
+          "raw": "【】"
+        }
+      ]
+    },
+    {
+      "line_number": 349,
+      "dialogue_index": 322,
+      "section": "MAIN4",
+      "speaker": "中の人",
+      "source_text": "また今回の調査では一次情報源のURLが特定できなかった部分があります。【慎重に】実運用での採用は慎重に判断してください。【】",
+      "clean_text": "また今回の調査では一次情報源のURLが特定できなかった部分があります。実運用での採用は慎重に判断してください。",
+      "markers": [
+        {
+          "label": "慎重に",
+          "type": "instruction",
+          "char_index": 35,
+          "raw": "【慎重に】"
+        },
+        {
+          "label": "",
+          "type": "reset",
+          "char_index": 55,
+          "raw": "【】"
+        }
+      ]
+    },
+    {
+      "line_number": 367,
+      "dialogue_index": 340,
+      "section": "MAIN4",
+      "speaker": "たくみ",
+      "source_text": "【強調して】「コピーをやめた先に自分のドライバがある」【】という今日のテーマがそのまま体現されています。",
+      "clean_text": "「コピーをやめた先に自分のドライバがある」という今日のテーマがそのまま体現されています。",
+      "markers": [
+        {
+          "label": "強調して",
+          "type": "instruction",
+          "char_index": 0,
+          "raw": "【強調して】"
+        },
+        {
+          "label": "",
+          "type": "reset",
+          "char_index": 21,
+          "raw": "【】"
+        }
+      ]
+    },
+    {
+      "line_number": 390,
+      "dialogue_index": 360,
+      "section": "MAIN5",
+      "speaker": "たくみ",
+      "source_text": "6月16日のコミット一本で、GCCがその【少しゆっくりめに】「存在しない規格の足場」【】を先に組み込みました。",
+      "clean_text": "6月16日のコミット一本で、GCCがその「存在しない規格の足場」を先に組み込みました。",
+      "markers": [
+        {
+          "label": "少しゆっくりめに",
+          "type": "instruction",
+          "char_index": 20,
+          "raw": "【少しゆっくりめに】"
+        },
+        {
+          "label": "",
+          "type": "reset",
+          "char_index": 32,
+          "raw": "【】"
+        }
+      ]
+    },
+    {
+      "line_number": 409,
+      "dialogue_index": 379,
+      "section": "MAIN5",
+      "speaker": "たくみ",
+      "source_text": "【慎重に】ただし今の時点ではC++29の機能は何も入っておらず、フラグを受け付けるという「入れ物」だけを作った状態です。【】",
+      "clean_text": "ただし今の時点ではC++29の機能は何も入っておらず、フラグを受け付けるという「入れ物」だけを作った状態です。",
+      "markers": [
+        {
+          "label": "慎重に",
+          "type": "instruction",
+          "char_index": 0,
+          "raw": "【慎重に】"
+        },
+        {
+          "label": "",
+          "type": "reset",
+          "char_index": 55,
+          "raw": "【】"
+        }
+      ]
+    },
+    {
+      "line_number": 427,
+      "dialogue_index": 395,
+      "section": "MAIN5",
+      "speaker": "中の人",
+      "source_text": "【慎重に】これは仮設定値で将来変更される可能性があります。【】",
+      "clean_text": "これは仮設定値で将来変更される可能性があります。",
+      "markers": [
+        {
+          "label": "慎重に",
+          "type": "instruction",
+          "char_index": 0,
+          "raw": "【慎重に】"
+        },
+        {
+          "label": "",
+          "type": "reset",
+          "char_index": 24,
+          "raw": "【】"
+        }
+      ]
+    },
+    {
+      "line_number": 479,
+      "dialogue_index": 444,
+      "section": "ENDING",
+      "speaker": "たくみ",
+      "source_text": "根は同じです。「コピーをやめる」ことの先に【強調して】「自分だけの機械」【】がある。",
+      "clean_text": "根は同じです。「コピーをやめる」ことの先に「自分だけの機械」がある。",
+      "markers": [
+        {
+          "label": "強調して",
+          "type": "instruction",
+          "char_index": 21,
+          "raw": "【強調して】"
+        },
+        {
+          "label": "",
+          "type": "reset",
+          "char_index": 30,
+          "raw": "【】"
+        }
+      ]
+    }
+  ]
+}

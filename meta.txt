@@ -1,4 +1,4 @@
-【Steam Machine復活】$1,049のLinuxゲーム機＋SteamOSがPCに解禁！AIが書いたRustドライバも登場｜Linux Cafe #XX
+自分の機械を作る自由\nSteamOS解禁・ゼロコピードライバ提案\nGCC 17がC++29の扉を開く\nLinux/OSSの今 2026年06月24日(水)
 
 ## タイトル案（3案）
 
@@ -24,7 +24,7 @@
 
 (4-1) the usual girl reads source code on a terminal screen labeled "Vino DRM Driver - Rust". A DisplayLink USB dock sits on the desk. The code editor shows Rust syntax highlighted in amber and blue. Focused, technical atmosphere.
 
-(4-2) the usual girl gestures proudly next to a large Rust logo and a Linuxmascot Tux wearing a builder's helmet. On a floating screen behind her, the text "cargo build - success" glows green. Clean illustration.
+(4-2) Generate an illustration image: the usual girl gestures proudly next to a large Rust logo and the Linux penguin mascot Tux wearing a builder's helmet. On a floating screen behind her, the text "cargo build - success" glows green. Clean cheerful illustration style.
 
 (5-1) the usual girl stands in front of a large GCC logo with "-std=c++29" written on a chalk-style banner. She holds a "C++29" flag. The background shows a compiler progress bar filling up. Exciting, forward-looking mood.
 
@@ -57,3 +57,7 @@ https://www.phoronix.com/news/Vino-DisplayLink-DL3-Rust-DRM （phoronix記事・
 https://gcc.gnu.org/git/?p=gcc.git;a=commit;h=0c5c6249 （GCCコミット 0c5c6249）
 https://www.phoronix.com/news/GCC-17-Adds-Cplusplus29-Support （phoronix記事）
 https://herbsutter.com/2026/06/ （Herb Sutterブルノ会議報告）
+
+# hashtags
+
+#Linux #SteamOS #SteamMachine #Rust #KDE #Wayland #VMware #GCC #cpp #オープンソース
