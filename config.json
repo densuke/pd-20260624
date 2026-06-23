@@ -1,0 +1,206 @@
+{
+  "engines": [
+    {
+      "name": "voicevox",
+      "url": "http://localhost:50021"
+    },
+    {
+      "name": "aivisspeech",
+      "url": "http://localhost:10101"
+    }
+  ],
+  "voice_generation": {
+    "max_workers_cpu_percent": 80,
+    "timeout_seconds": 180,
+    "emotion_emphasis": {
+      "enabled": false,
+      "factor": 1.6
+    }
+  },
+  "script_parts": {
+    "intro": "--- PODCAST_INTRO ---",
+    "self_intro": "--- SELF_INTRO ---",
+    "main1": "--- MAIN1 ---",
+    "main2": "--- MAIN2 ---",
+    "main3": "--- MAIN3 ---",
+    "main4": "--- MAIN4 ---",
+    "main5": "--- MAIN5 ---",
+    "ending": "--- ENDING ---"
+  },
+  "default_paths": {
+    "config": "config.json",
+    "script": "script.txt",
+    "replace_dict": "replace.csv",
+    "output": "trend.wav",
+    "speakers": "speakers.json",
+    "bgm_config": "bgm_config.json"
+  },
+  "command_paths": {
+    "ffmpeg": "",
+    "ffprobe": ""
+  },
+  "subtitle_generation": {
+    "enabled": true,
+    "font_size": 72,
+    "dynamic_font_sizing": true,
+    "max_font_size": 96,
+    "max_lines": 3,
+    "character_width_ratio": 0.6,
+    "font_file": "ヒラギノ丸ゴ ProN W4",
+    "font_color": "FFFFFF",
+    "outline_color": "000000",
+    "background_color": "black@0.7",
+    "position_x": 10,
+    "position_y": "h-text_h-10",
+    "include_speaker_names": false,
+    "output_srt_file": "trend.srt",
+    "autolinebreak": {
+      "enabled": true,
+      "debug_mode": false,
+      "char_limit": [
+        26,
+        5
+      ]
+    }
+  },
+  "movie_mix_crossfade": {
+    "enabled": true,
+    "fade_duration": 1.0,
+    "transition_mode": "CROSSFADE_NO_INCREASE",
+    "crossfade_effect": "FADE",
+    "overlap_extension": 1.0,
+    "use_hardware_acceleration": "auto"
+  },
+  "video_generation": {
+    "enabled": true,
+    "resolution": "1080p",
+    "framerate": 30,
+    "codec": "h264",
+    "output_format": "mp4",
+    "use_hardware_acceleration": "auto",
+    "background_video": "ball_bokeh_02_slyblue.mp4",
+    "preset": "veryslow",
+    "swift_quality": 0.5,
+    "ken_burns": {
+      "enabled": true,
+      "zoom_max": 1.08,
+      "direction": "in"
+    }
+  },
+  "opening_short": {
+    "top_text": "",
+    "bottom_text": "気になる答えは本編で\n概要欄のリンクから",
+    "bg_color": "#000000",
+    "text": {
+      "font_name": "Hiragino Maru Gothic Pro",
+      "color": "#FFFF80",
+      "outline_color": "#000000",
+      "top_align": "center",
+      "bottom_align": "center",
+      "box_enabled": true,
+      "box_color": "#000000",
+      "box_opacity": 0.58,
+      "box_margin_x": 32,
+      "box_padding_y": 30,
+      "box_border_color": "#FFFFFF",
+      "box_border_opacity": 0.22,
+      "top_box_extra_height": 40,
+      "bottom_box_extra_height": 190,
+      "top_text_margin_y": 96,
+      "bottom_text_margin_y": 140
+    }
+  },
+  "short_clips": {
+    "clip_length": 8.5,
+    "fade_duration": 1.5,
+    "selection_strategy": "center",
+    "minimum_duration": 5,
+    "source": "trend.mp4",
+    "vertical_text_top": "今回の動画はこんな感じ\n【ダイジェスト版】",
+    "vertical_text_bottom": "本編は\nメインチャンネルにて\n見てくださいね!",
+    "vertical_text_align_top": "center",
+    "vertical_text_align_bottom": "center",
+    "vertical_text_font_name": "Hiragino Maru Gothic Pro",
+    "vertical_text_color": "#FFFF80",
+    "vertical_text_outline_color": "#000000"
+  },
+  "topics_image": {
+    "background_source": "",
+    "output_size": [1920, 1080],
+    "font_name": "ヒラギノ丸ゴ ProN W4",
+    "text_color": "FFFFFF",
+    "outline_color": "000000",
+    "outline_width": 3,
+    "header_text_default": "今日のトピック一覧",
+    "header_font_size": 72,
+    "bullet_font_size": 56,
+    "bullet_marker": "・",
+    "line_spacing": 1.35,
+    "overlay_color": "000000",
+    "overlay_opacity": 0.55,
+    "overlay_blur_radius": 6,
+    "overlay_top_ratio": 0.0,
+    "overlay_bottom_ratio": 0.75,
+    "overlay_horizontal_padding": 96,
+    "text_horizontal_padding": 64,
+    "text_top_padding": 48
+  },
+  "cache": {
+    "enabled": true,
+    "directory": "~/.cache/pd2/media-cache",
+    "max_age_days": 14,
+    "auto_cleanup": true
+  },
+  "overlay_panel": {
+    "enabled": true,
+    "font_file": "Menlo",
+    "font_size": 60,
+    "text_color": "AAFFAA",
+    "outline_color": "003300",
+    "outline_width": 2,
+    "box_color": "001800",
+    "box_opacity": 0.55,
+    "pos_x": 160,
+    "pos_y": 80,
+    "topic_header_offset_y": 80,
+    "box_width": 1600,
+    "box_height": 680,
+    "margin_x": 160,
+    "margin_y": 80,
+    "max_lines": 12,
+    "fade": 0.2,
+    "highlight_color": "FFFF00",
+    "emphasis_color": "FF4444",
+    "emphasis_font_scale": 160
+  },
+  "telop": {
+    "enabled": false,
+    "font_file": "Hiragino Sans",
+    "font_size": 130,
+    "text_color": "FFFFFF",
+    "outline_color": "000000",
+    "outline_width": 5,
+    "duration": 2.5,
+    "fade": 0.25
+  },
+  "topic_header": {
+    "enabled": true,
+    "sections": {
+      "MAIN1": true,
+      "MAIN2": true,
+      "MAIN3": true,
+      "MAIN4": true,
+      "MAIN5": true,
+      "PODCAST_INTRO": false,
+      "SELF_INTRO": false,
+      "ENDING": false
+    }
+  },
+  "intro_flash": {
+    "enabled": false,
+    "keywords": [],
+    "font_size": 110,
+    "text_color": "FF0000",
+    "outline_color": "FFFFFF"
+  }
+}

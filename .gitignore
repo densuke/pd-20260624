@@ -1,0 +1,21 @@
+.cache/
+.tmp/
+*.tmp
+.cache
+.claude/settings.local.json
+.temp_video
+trend.mp4
+*.wav
+*.mp4
+*.wav
+.DS_Store
+assets/topics.png
+timeline.txt
+.workflow-status/
+
+# 共有アセット(base_dir)の誤コピー混入を無害化 (巨大バイナリの commit 防止)
+base-assets/
+cache/
+
+# Snakemake (just レシピが内部実行) の一時状態 (#307)
+.snakemake/

@@ -1,0 +1,17 @@
+{
+  "_comment": "OP(フリーレン風オープニング)予告プラン。podcast-opening-generator スキルで本編 MAIN1-5 から断片を選定して埋める。各 fragments.text は本編から括り出した『最も伝えたい一言』を短いアオリ文へ凝縮したもの(本編のネタバレ過多は避ける)。emphasis:true は最も強くアピールしたい1つだけ(末尾付近・大 font_size・一斉消去の起点)。ghost:true は音声なし・背面に薄く流れるキーワード(speaker 省略可)。landing.text=null で meta.txt の採用タイトルから着地文を自動生成する。【#272】本編断片(main)は既定で横書き(horizontal): スマホで視線移動が少なく速く読め、緊迫感が伝わりやすい。vertical は装飾的アクセント用途(主に ghost 背景)に限定する。詳細: skills/podcast-opening-generator/SKILL.md / docs/specs/opening-preview-generator.md。`just opening` で op.mp4 を生成し、PODCAST_INTRO を <media file=\"op.mp4\" mode=\"foreground\"> にする。",
+  "resolution": "1920x1080",
+  "speed": 1.25,
+  "fragments": [
+    {"text": "(MAIN1 の最も伝えたい一言)", "speaker": "たくみ", "style": "horizontal", "angle": 0, "font_size": 96, "overlap_after": 0.1},
+    {"text": "(MAIN2 の最も伝えたい一言)", "speaker": "ほのか", "style": "horizontal", "angle": -8, "font_size": 110, "overlap_after": 0.1},
+    {"text": "(MAIN3 の最も伝えたい一言)", "speaker": "たくみ", "style": "horizontal", "angle": 6, "font_size": 90, "overlap_after": 0.1},
+    {"text": "(MAIN4 の最も伝えたい一言)", "speaker": "ほのか", "style": "horizontal", "angle": -4, "font_size": 80, "overlap_after": 0.1},
+    {"text": "(MAIN5 の最も伝えたい一言)", "speaker": "たくみ", "style": "horizontal", "angle": 3, "font_size": 88, "overlap_after": 0.1},
+    {"text": "(最も強くアピールしたい一言)", "speaker": "ほのか", "style": "horizontal", "angle": 2, "font_size": 260, "overlap_after": -0.8, "emphasis": true, "pos": [960, 500]},
+    {"text": "(背景に流すキーワード1)", "ghost": true, "style": "horizontal", "angle": -12, "font_size": 140},
+    {"text": "(背景に流すキーワード2)", "ghost": true, "style": "vertical", "angle": 8, "font_size": 120},
+    {"text": "(背景に流すキーワード3)", "ghost": true, "style": "horizontal", "angle": 5, "font_size": 160}
+  ],
+  "landing": {"text": null, "speaker": "ほのか"}
+}

@@ -1,0 +1,11 @@
+{
+  "_comment": "各セクションの表示用タイトル。timeline.txt、assets/topics.png 合成、絵の文字オーバーレイ等の共通参照元。PODCAST_INTRO は op.mp4(前景OP)に置換されるためセリフ用セクションではない。TOPICS は廃止し、トピック予告は SELF_INTRO 末尾に圧縮する。MAIN1-5 はエピソードごとに埋めること。",
+  "PODCAST_INTRO": "オープニング",
+  "SELF_INTRO": "オープニングトーク",
+  "MAIN1": "",
+  "MAIN2": "",
+  "MAIN3": "",
+  "MAIN4": "",
+  "MAIN5": "",
+  "ENDING": "エンディング"
+}
