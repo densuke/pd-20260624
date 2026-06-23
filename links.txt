@@ -1,0 +1,24 @@
+■ 分析：二つの賭けが同じ筐体に同居している
+- Phoronix「Steam Machine Launches, Priced $1049 To $1428 USD」 https://is.gd/Cd33fl
+- Steam Community / Steam Deck Official Announcement「Steam :: Steam Deck :: SteamOS 3.8」 https://is.gd/7tk8W9
+- GamingOnLinux「SteamOS 3.8 is out with initial Steam Machine support, Desktop Mode upgrades, new Graphics Drivers」 https://is.gd/Y921DA
+
+■ 分析：買収後も続くアップストリーム貢献と、ゼロコピーの潮流
+- Phoronix「Broadcom Working On VMware Zero-Copy Buffer Sharing Between VMs And Hypervisor」 https://is.gd/8p8B3w
+- Broadcom Knowledge Base「Linux VMCI driver features and bug fixes」 https://is.gd/S0KNy2
+- Broadcom Knowledge Base「Linux vsock (for VMCI based transport) driver features and bug fixes」 https://is.gd/sJPST6
+
+■ 分析：地味さの価値と、X11 終焉という分岐点
+- KDE Community「KDE Plasma 6.7.1, Bugfix Release for June」 https://is.gd/7LDONp
+- KDE Community「Plasma 6.7.1 complete changelog」 https://is.gd/SZdAp0
+- KDE Community「KDE Plasma 6.7 リリースアナウンス」 https://is.gd/SZGXqe
+
+■ 分析：「自分で作る」自由の最前線
+- Phoronix「Experimental, Reverse-Engineered & AI Assisted Rust Driver Targets Modern DisplayLink Hardware」 https://is.gd/aireVD
+- DisplayLink Support「Why has DisplayLink not released source code for the Linux DisplayLink Manager?」 https://is.gd/w53LCZ
+- GitHub「DisplayLink/evdi — Extensible Virtual Display Interface」 https://is.gd/NxhKDa
+
+■ 分析：「フラグが増えた」以上の意味と、未来への前借り
+- Phoronix「GCC 17 Lands Initial Infrastructure For C++29」 https://is.gd/hZQ30K
+- GitHub gcc-mirror「Commit 0c5c6249 — c++, libcpp: Add -std=c++2[9d] and -std=gnu++2[9d] options (Jakub Jelinek, 2026-06-16)」 https://is.gd/fQSaap
+- GNU Project「C++ Standards Support in GCC」 https://is.gd/dlDSur

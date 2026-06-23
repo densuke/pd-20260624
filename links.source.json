@@ -1,0 +1,126 @@
+{
+  "_pd2_version": 1,
+  "source": "source_report.md",
+  "topics": [
+    {
+      "index": null,
+      "title": "分析：二つの賭けが同じ筐体に同居している",
+      "links": [
+        {
+          "title": "Phoronix「Steam Machine Launches, Priced $1049 To $1428 USD」",
+          "url": "https://www.phoronix.com/news/Steam-Machine-1049",
+          "category": "primary",
+          "short_url": "https://is.gd/Cd33fl"
+        },
+        {
+          "title": "Steam Community / Steam Deck Official Announcement「Steam :: Steam Deck :: SteamOS 3.8」",
+          "url": "https://steamcommunity.com/games/1675200/announcements/detail/697641379212298073",
+          "category": "primary",
+          "short_url": "https://is.gd/7tk8W9"
+        },
+        {
+          "title": "GamingOnLinux「SteamOS 3.8 is out with initial Steam Machine support, Desktop Mode upgrades, new Graphics Drivers」",
+          "url": "https://www.gamingonlinux.com/2026/06/steamos-3-8-is-out-with-initial-steam-machine-support-desktop-mode-upgrades-new-graphics-drivers/",
+          "category": "reference",
+          "short_url": "https://is.gd/Y921DA"
+        }
+      ]
+    },
+    {
+      "index": null,
+      "title": "分析：買収後も続くアップストリーム貢献と、ゼロコピーの潮流",
+      "links": [
+        {
+          "title": "Phoronix「Broadcom Working On VMware Zero-Copy Buffer Sharing Between VMs And Hypervisor」",
+          "url": "https://www.phoronix.com/news/VMware-Zero-Copy-Sharing-Linux",
+          "category": "primary",
+          "short_url": "https://is.gd/8p8B3w"
+        },
+        {
+          "title": "Broadcom Knowledge Base「Linux VMCI driver features and bug fixes」",
+          "url": "https://knowledge.broadcom.com/external/article/313775/linux-vmci-driver-features-and-bug-fixes.html",
+          "category": "primary",
+          "short_url": "https://is.gd/S0KNy2"
+        },
+        {
+          "title": "Broadcom Knowledge Base「Linux vsock (for VMCI based transport) driver features and bug fixes」",
+          "url": "https://knowledge.broadcom.com/external/article/313782/linux-vsock-for-vmci-based-transport-dri.html",
+          "category": "primary",
+          "short_url": "https://is.gd/sJPST6"
+        }
+      ]
+    },
+    {
+      "index": null,
+      "title": "分析：地味さの価値と、X11 終焉という分岐点",
+      "links": [
+        {
+          "title": "KDE Community「KDE Plasma 6.7.1, Bugfix Release for June」",
+          "url": "https://kde.org/announcements/plasma/6/6.7.1/",
+          "category": "primary",
+          "short_url": "https://is.gd/7LDONp"
+        },
+        {
+          "title": "KDE Community「Plasma 6.7.1 complete changelog」",
+          "url": "https://kde.org/announcements/changelogs/plasma/6/6.7.0-6.7.1/",
+          "category": "primary",
+          "short_url": "https://is.gd/SZdAp0"
+        },
+        {
+          "title": "KDE Community「KDE Plasma 6.7 リリースアナウンス」",
+          "url": "https://kde.org/announcements/plasma/6/6.7.0/",
+          "category": "primary",
+          "short_url": "https://is.gd/SZGXqe"
+        }
+      ]
+    },
+    {
+      "index": null,
+      "title": "分析：「自分で作る」自由の最前線",
+      "links": [
+        {
+          "title": "Phoronix「Experimental, Reverse-Engineered & AI Assisted Rust Driver Targets Modern DisplayLink Hardware」",
+          "url": "https://www.phoronix.com/news/Experimental-Vino-DRM-Driver",
+          "category": "primary",
+          "short_url": "https://is.gd/aireVD"
+        },
+        {
+          "title": "DisplayLink Support「Why has DisplayLink not released source code for the Linux DisplayLink Manager?」",
+          "url": "https://support.displaylink.com/knowledgebase/articles/1104056-why-has-displaylink-not-released-source-code-for-t",
+          "category": "primary",
+          "short_url": "https://is.gd/w53LCZ"
+        },
+        {
+          "title": "GitHub「DisplayLink/evdi — Extensible Virtual Display Interface」",
+          "url": "https://github.com/DisplayLink/evdi",
+          "category": "primary",
+          "short_url": "https://is.gd/NxhKDa"
+        }
+      ]
+    },
+    {
+      "index": null,
+      "title": "分析：「フラグが増えた」以上の意味と、未来への前借り",
+      "links": [
+        {
+          "title": "Phoronix「GCC 17 Lands Initial Infrastructure For C++29」",
+          "url": "https://www.phoronix.com/news/GCC-17-std-CPP29-Experimental",
+          "category": "primary",
+          "short_url": "https://is.gd/hZQ30K"
+        },
+        {
+          "title": "GitHub gcc-mirror「Commit 0c5c6249 — c++, libcpp: Add -std=c++2[9d] and -std=gnu++2[9d] options (Jakub Jelinek, 2026-06-16)」",
+          "url": "https://github.com/gcc-mirror/gcc/commit/0c5c6249a2e9a75d2e7d1c6c434487c8dc077130",
+          "category": "primary",
+          "short_url": "https://is.gd/fQSaap"
+        },
+        {
+          "title": "GNU Project「C++ Standards Support in GCC」",
+          "url": "https://gcc.gnu.org/projects/cxx-status.html",
+          "category": "primary",
+          "short_url": "https://is.gd/dlDSur"
+        }
+      ]
+    }
+  ]
+}
