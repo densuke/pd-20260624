@@ -8,6 +8,7 @@ GameNetworkingSockets,ゲームネットワーキングソケッツ
 Sovereign Tech Agency,ソブリンテックエージェンシー
 Release Candidate 1,リリースキャンディデートワン
 Sovereign Tech Fund,ソブリンテックファンド
+vmw_zerocopy_driver,ブイエムダブリュー・ゼロコピー・ドライバ
 Mitchell Hashimoto,ミッチェルハシモト
 Project Glasswing,プロジェクトグラスウィング
 Release Candidate,リリースキャンディデート
@@ -17,15 +18,23 @@ GitHub Actions,ギットハブアクションズ
 GitHub Copilot,ギットハブコパイロット
 Sovereign Tech,ソブリンテック
 Use-after-free,ユーズアフターフリー
+Rishi Chhibber,リシ・チバー
 Khronos Group,クロノスグループ
+Jakub Jelinek,ヤクブ・イェリネク
 Peer to Peer,ピアツーピア
 Pull Request,プルリクエスト
+The Register,ザ・レジスター
 Chris Mason,クリスメイソン
 Claude Code,クロードコード
 オープンウェイトモデル,オープンウェイトモデル
+DisplayLink,ディスプレイリンク
+SteamOS 3.8,スチームオーエス・さんてんはち
+Dave Airlie,デイブ・エアリー
 Intel i486,インテルアイよんはちろく
 Kubernetes,クバネティス
 TypeScript,タイプスクリプト
+Controller,コントローラー
+Dell D6000,デル・ディーろくせんばん
 Anthropic,アンソロピック
 HashiCorp,ハシコープ
 Hashimoto,ハシモト
@@ -34,12 +43,15 @@ Sovereign,ソブリン
 syzkaller,シーズコーラー
 WebSocket,ウェブソケット
 トラフィックを弾く,とらふぃっくをはじく
+cplusplus,シープラスプラス
 AppArmor,アップアーマー
 Chromium,クロミウム
 fsディレクトリ,エフエスディレクトリ
 rootless,ルートレス
 シープラスプラス,シープラスプラス
 リクエストを弾く,りくえすとをはじく
+Broadcom,ブロードコム
+Griffais,グリフェー
 Actions,アクションズ
 Agentic,エージェンティック
 AGPL v3,エージーピーエルブイスリー
@@ -59,6 +71,10 @@ Windows,ウィンドウズ
 必要になります,ひつようになります
 確認が必要です,かくにんがひつようです
 重要になります,じゅうようになります
+Machine,マシン
+SteamOS,スチームオーエス
+Red Hat,レッドハット
+Desktop,デスクトップ
 AIスロップ,エーアイスロップ
 C/C++系,シーシープラスプラスけい
 Chrome,クローム
@@ -81,6 +97,12 @@ x86-64,エックスハチロクロクジュウヨン
 x86_64,エックスハチロクロクジュウヨン
 落としどころ,おとしどころ
 要になります,かなめになります
+VMware,ブイエムウェア
+Plasma,プラズマ
+Reddit,レディット
+memcpy,メムコピー
+Sutter,サッター
+Nvidia,エヌビディア
 Cargo,カーゴ
 CI/CD,シーアイシーディー
 CMake,シーメイク
@@ -110,6 +132,14 @@ Valve,バルブ
 重要となる,じゅうようとなる
 重要なのは,じゅうようなのは
 開き波括弧,ひらきなみかっこ
+C++29,シープラスプラス・にじゅうきゅう
+c++29,シープラスプラス・にじゅうきゅう
+GDDR6,ジーディーディーアールシックス
+C++26,シープラスプラス・にじゅうろく
+C++17,シープラスプラス・じゅうなな
+C++20,シープラスプラス・にじゅう
+C++23,シープラスプラス・にじゅうさん
+C++98,シープラスプラス・きゅうはち
 4つ目の,よっつめの
 ACPI,エーシーピーアイ
 BYOK,ビーワイオーケー
@@ -160,7 +190,26 @@ Zram,ゼットラム
 見える化,みえるか
 重要です,じゅうようです
 開けなく,ひらけなく
-(笑),
+Cafe,カフェ
+Vino,ヴィーノ
+DRAM,ディーラム
+NAND,ナンド
+RDNA,アールディーエヌエー
+DDR5,ディーディーアールファイブ
+VRAM,ブイラム
+Deck,デック
+LAVD,エルエーブイディー
+VMCI,ブイエムシーアイ
+KWin,ケーウィン
+evdi,エブディー
+WG21,ダブリュージー・にじゅういち
+Herb,ハーブ
+LKML,エルケーエムエル
+Zen4,ゼンフォー
+Opus,オーパス
+ESXi,イーエスエックスアイ
+Gbps,ギガビーピーエス
+(笑),わらい
 486,よんはちろく
 4つ目,よっつめ
 AMD,エーエムディー
@@ -231,6 +280,18 @@ ZFS,ゼットエフエス
 誤隔離,ごかくり
 重要性,じゅうようせい
 開けば,ひらけば
+KDE,ケーディーイー
+DL3,ディーエルスリー
+std,スタンダード
+Zen,ゼン
+GHz,ギガヘルツ
+PPN,ピーピーエヌ
+IEC,アイイーシー
+UFO,ユーフォー
+USB,ユーエスビー
+URL,ユーアールエル
+ESX,イーエスエックス
+TCP,ティーシーピー
 --,ダブルダッシュ
 2D,ツーディー
 3D,スリーディー
@@ -267,3 +328,9 @@ UX,ユーエックス
 重め,おもめ
 重要,じゅうよう
 雑に,ざつに
+GB,ギガバイト
+TB,テラバイト
+PT,ピーティー
+KB,キロバイト
+IP,アイピー
+x,エックス

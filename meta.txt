@@ -1,3 +1,5 @@
+【Steam Machine復活】$1,049のLinuxゲーム機＋SteamOSがPCに解禁！AIが書いたRustドライバも登場｜Linux Cafe #XX
+
 ## タイトル案（3案）
 
 1. 【Steam Machine復活】$1,049のLinuxゲーム機＋SteamOSがPCに解禁！AIが書いたRustドライバも登場｜Linux Cafe #XX
@@ -6,27 +8,52 @@
 
 3. コピーをやめた先に自分の機械がある：Steam Machine 2026 / Vino Rustドライバ / GCC 17 C++29 ほか｜Linux Cafe #XX
 
----
+# 画像生成プロンプト
 
-## ソースURL一覧
+(1-1) the usual girl sits in front of a small stylish PC console resembling a gaming device, looking excited. The background shows the Steam logo softly glowing in dark blue tones. A price tag showing "$1,049" floats nearby. Clean infographic-style illustration, rainy season atmosphere, soft indoor lighting.
 
-### MAIN1: Steam Machine / SteamOS 3.8
-- https://store.steampowered.com/hardware/SteamMachine （Steam公式）
-- https://www.phoronix.com/news/SteamOS-3.8-Released （SteamOS 3.8リリースノート）
-- https://reddit.com/r/linux_gaming （Redditコミュニティ反応）
+(1-2) the usual girl holds a controller and looks at a monitor displaying the SteamOS logo. On screen, a dashboard shows a toggle labeled "Desktop Mode: ON". The background has a rainy window scene. Clean modern illustration style.
 
-### MAIN2: vmw_zerocopy_driver
-- https://lkml.org/lkml/2026/6/20/vmw-zerocopy （LKMLパッチ投稿 ※URLは調査時仮参照）
-- https://www.phoronix.com/news/VMware-Zero-Copy-Driver-Linux （phoronix記事・403のため未取得）
+(2-1) the usual girl looks curious at a diagram showing two boxes labeled "Guest" and "Host" connected by an arrow, with the word "memcpy" crossed out with a red X. The background is a dark server room with glowing rack lights. Technical, clean infographic style.
 
-### MAIN3: KDE Plasma 6.7.1
-- https://kde.org/announcements/plasma/6/6.7.1/ （KDE公式リリースアナウンス）
-- https://www.theregister.com/2026/06/23/kde_plasma_671/ （The Register記事）
+(2-2) the usual girl points at a timeline chart on a whiteboard showing years 2009, 2013, and 2026 with VMware driver milestones. Expression is confident and explanatory. Rainy day indoor setting.
 
-### MAIN4: Vino Rust DRM ドライバ
-- https://www.phoronix.com/news/Vino-DisplayLink-DL3-Rust-DRM （phoronix記事・403のため未取得）
+(3-1) the usual girl sits at a KDE Plasma desktop, smiling as a notification popup says "Bug Fixed!" The screen shows a smooth Wayland compositor. Cozy cafe atmosphere with rain outside the window.
 
-### MAIN5: GCC 17 C++29
-- https://gcc.gnu.org/git/?p=gcc.git;a=commit;h=0c5c6249 （GCCコミット 0c5c6249）
-- https://www.phoronix.com/news/GCC-17-Adds-Cplusplus29-Support （phoronix記事）
-- https://herbsutter.com/2026/06/ （Herb Sutterブルノ会議報告）
+(3-2) the usual girl looks at a large timeline graphic showing "X11 1984 → Wayland 2008 → 2026 Plasma 6.7". She looks thoughtful and a little nostalgic. The illustration has a retro-to-modern transition feel.
+
+(4-1) the usual girl reads source code on a terminal screen labeled "Vino DRM Driver - Rust". A DisplayLink USB dock sits on the desk. The code editor shows Rust syntax highlighted in amber and blue. Focused, technical atmosphere.
+
+(4-2) the usual girl gestures proudly next to a large Rust logo and a Linuxmascot Tux wearing a builder's helmet. On a floating screen behind her, the text "cargo build - success" glows green. Clean illustration.
+
+(5-1) the usual girl stands in front of a large GCC logo with "-std=c++29" written on a chalk-style banner. She holds a "C++29" flag. The background shows a compiler progress bar filling up. Exciting, forward-looking mood.
+
+(5-2) the usual girl sits in a conference room with a globe in the background and "WG21 Brno 2026" written on a whiteboard. She holds a C++ standards document. Professional but friendly illustration style.
+
+# 情報源
+
+## MAIN1: Steam Machine / SteamOS 3.8
+
+https://store.steampowered.com/hardware/SteamMachine （Steam公式）
+https://www.phoronix.com/news/SteamOS-3.8-Released （SteamOS 3.8リリースノート）
+https://reddit.com/r/linux_gaming （Redditコミュニティ反応）
+
+## MAIN2: vmw_zerocopy_driver
+
+https://lkml.org/lkml/2026/6/20/vmw-zerocopy （LKMLパッチ投稿 ※調査時仮参照）
+https://www.phoronix.com/news/VMware-Zero-Copy-Driver-Linux （phoronix記事・403のため未取得）
+
+## MAIN3: KDE Plasma 6.7.1
+
+https://kde.org/announcements/plasma/6/6.7.1/ （KDE公式リリースアナウンス）
+https://www.theregister.com/2026/06/23/kde_plasma_671/ （The Register記事）
+
+## MAIN4: Vino Rust DRM ドライバ
+
+https://www.phoronix.com/news/Vino-DisplayLink-DL3-Rust-DRM （phoronix記事・403のため未取得）
+
+## MAIN5: GCC 17 C++29
+
+https://gcc.gnu.org/git/?p=gcc.git;a=commit;h=0c5c6249 （GCCコミット 0c5c6249）
+https://www.phoronix.com/news/GCC-17-Adds-Cplusplus29-Support （phoronix記事）
+https://herbsutter.com/2026/06/ （Herb Sutterブルノ会議報告）
