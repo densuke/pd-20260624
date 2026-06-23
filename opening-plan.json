@@ -3,15 +3,15 @@
   "resolution": "1920x1080",
   "speed": 1.25,
   "fragments": [
-    {"text": "(MAIN1 の最も伝えたい一言)", "speaker": "たくみ", "style": "horizontal", "angle": 0, "font_size": 96, "overlap_after": 0.1},
-    {"text": "(MAIN2 の最も伝えたい一言)", "speaker": "ほのか", "style": "horizontal", "angle": -8, "font_size": 110, "overlap_after": 0.1},
-    {"text": "(MAIN3 の最も伝えたい一言)", "speaker": "たくみ", "style": "horizontal", "angle": 6, "font_size": 90, "overlap_after": 0.1},
-    {"text": "(MAIN4 の最も伝えたい一言)", "speaker": "ほのか", "style": "horizontal", "angle": -4, "font_size": 80, "overlap_after": 0.1},
-    {"text": "(MAIN5 の最も伝えたい一言)", "speaker": "たくみ", "style": "horizontal", "angle": 3, "font_size": 88, "overlap_after": 0.1},
-    {"text": "(最も強くアピールしたい一言)", "speaker": "ほのか", "style": "horizontal", "angle": 2, "font_size": 260, "overlap_after": -0.8, "emphasis": true, "pos": [960, 500]},
-    {"text": "(背景に流すキーワード1)", "ghost": true, "style": "horizontal", "angle": -12, "font_size": 140},
-    {"text": "(背景に流すキーワード2)", "ghost": true, "style": "vertical", "angle": 8, "font_size": 120},
-    {"text": "(背景に流すキーワード3)", "ghost": true, "style": "horizontal", "angle": 5, "font_size": 160}
+    {"text": "SteamOSがデスクトップPCに降りてくる", "speaker": "たくみ", "style": "horizontal", "angle": 0, "font_size": 96, "overlap_after": 0.1},
+    {"text": "コピーをやめたら速くなった", "speaker": "ほのか", "style": "horizontal", "angle": -8, "font_size": 110, "overlap_after": 0.1},
+    {"text": "X11が40年の歴史に幕を下ろす", "speaker": "たくみ", "style": "horizontal", "angle": 6, "font_size": 90, "overlap_after": 0.1},
+    {"text": "AIが書いたRustドライバが動いた", "speaker": "ほのか", "style": "horizontal", "angle": -4, "font_size": 80, "overlap_after": 0.1},
+    {"text": "GCCが存在しない規格の扉を開けた", "speaker": "たくみ", "style": "horizontal", "angle": 3, "font_size": 88, "overlap_after": 0.1},
+    {"text": "$1,049", "speaker": "ほのか", "style": "horizontal", "angle": 2, "font_size": 260, "overlap_after": -0.8, "emphasis": true, "pos": [960, 500]},
+    {"text": "SteamOS", "ghost": true, "style": "horizontal", "angle": -12, "font_size": 140},
+    {"text": "Rust", "ghost": true, "style": "vertical", "angle": 8, "font_size": 120},
+    {"text": "C++29", "ghost": true, "style": "horizontal", "angle": 5, "font_size": 160}
   ],
   "landing": {"text": null, "speaker": "ほのか"}
 }

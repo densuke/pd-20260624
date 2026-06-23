@@ -1,0 +1,32 @@
+## タイトル案（3案）
+
+1. 【Steam Machine復活】$1,049のLinuxゲーム機＋SteamOSがPCに解禁！AIが書いたRustドライバも登場｜Linux Cafe #XX
+
+2. 自分の機械を作る自由：SteamOS解禁・ゼロコピードライバ提案・GCC 17がC++29の扉を開く｜Linux Cafe #XX
+
+3. コピーをやめた先に自分の機械がある：Steam Machine 2026 / Vino Rustドライバ / GCC 17 C++29 ほか｜Linux Cafe #XX
+
+---
+
+## ソースURL一覧
+
+### MAIN1: Steam Machine / SteamOS 3.8
+- https://store.steampowered.com/hardware/SteamMachine （Steam公式）
+- https://www.phoronix.com/news/SteamOS-3.8-Released （SteamOS 3.8リリースノート）
+- https://reddit.com/r/linux_gaming （Redditコミュニティ反応）
+
+### MAIN2: vmw_zerocopy_driver
+- https://lkml.org/lkml/2026/6/20/vmw-zerocopy （LKMLパッチ投稿 ※URLは調査時仮参照）
+- https://www.phoronix.com/news/VMware-Zero-Copy-Driver-Linux （phoronix記事・403のため未取得）
+
+### MAIN3: KDE Plasma 6.7.1
+- https://kde.org/announcements/plasma/6/6.7.1/ （KDE公式リリースアナウンス）
+- https://www.theregister.com/2026/06/23/kde_plasma_671/ （The Register記事）
+
+### MAIN4: Vino Rust DRM ドライバ
+- https://www.phoronix.com/news/Vino-DisplayLink-DL3-Rust-DRM （phoronix記事・403のため未取得）
+
+### MAIN5: GCC 17 C++29
+- https://gcc.gnu.org/git/?p=gcc.git;a=commit;h=0c5c6249 （GCCコミット 0c5c6249）
+- https://www.phoronix.com/news/GCC-17-Adds-Cplusplus29-Support （phoronix記事）
+- https://herbsutter.com/2026/06/ （Herb Sutterブルノ会議報告）
